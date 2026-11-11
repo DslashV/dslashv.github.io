@@ -1,0 +1,15 @@
+body {
+    background-color: rgb(35, 148, 70);   
+}
+
+link {
+    border: none;
+    font: bold;
+    font-size: larger;
+    text-align: center;
+}
+
+button {
+    font-size: larger;
+    align-items: center;
+}
